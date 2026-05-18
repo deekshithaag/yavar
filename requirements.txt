@@ -1,0 +1,15 @@
+# Core dependencies
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+numpy>=1.24.0,<2.0.0
+opencv-python-headless>=4.8.0
+PyYAML>=6.0
+
+# OCR Engines
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+easyocr>=1.7.0
+
+# Utilities
+tqdm>=4.65.0
+click>=8.1.0

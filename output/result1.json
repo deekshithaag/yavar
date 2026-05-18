@@ -1,0 +1,989 @@
+{
+  "metadata": {
+    "input_file": "nsGIo.pdf",
+    "pages_processed": 1,
+    "processing_time_seconds": 146.27,
+    "pipeline_version": "1.0.0",
+    "dpi": 300
+  },
+  "fields": {
+    "text_top_left": {
+      "value": "SPARES/LABOURBILI",
+      "confidence": 49.99,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 416,
+        "y1": 73,
+        "x2": 727,
+        "y2": 130
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "SPARE$/LABOQA BILL",
+          "value_after": "SPAAESTLABOURBG",
+          "confidence_change": 9.46
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "SPAAESTLABOURBG",
+          "value_after": "SPAAES r LABOUR eq1",
+          "confidence_change": -1.17
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "SPAAESTLABOURBG",
+          "value_after": "SPARES/LABOURBILI",
+          "confidence_change": 11.01
+        },
+        {
+          "strategy": "region_recrop",
+          "value_before": "SPARES/LABOURBILI",
+          "value_after": "SpAREs r LaBOur erD",
+          "confidence_change": -18.4
+        },
+        {
+          "strategy": "super_resolution",
+          "value_before": "SPARES/LABOURBILI",
+          "value_after": "",
+          "confidence_change": -50.94
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "linguistic_anomaly",
+        "failure_reason": "Low cross-engine agreement (score: 21/100) — OCR engines disagree on the text, indicating ambiguous handwriting; Low linguistic plausibility (score: 49/100) — character sequences are unusual, possibly garbled",
+        "failure_signals": {
+          "cross_engine_agreement": 21.052631578947366,
+          "linguistic_plausibility": 48.51653906778205
+        },
+        "confidence_gap": 26.55,
+        "recommended_action": "REJECT_AND_RESCAN - Value cannot be trusted, document needs rescanning",
+        "repair_attempts_count": 5
+      }
+    },
+    "text_top_left_field_002": {
+      "value": "NAVAYUG BYKES",
+      "confidence": 61.05,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 128,
+        "y1": 93,
+        "x2": 539,
+        "y2": 175
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "NAVAYUG BYHES",
+          "value_after": "NAYAXUG BIRES",
+          "confidence_change": 2.79
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "NAYAXUG BIRES",
+          "value_after": "NAVAYUG BIRES Opp.&.",
+          "confidence_change": -11.11
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "NAYAXUG BIRES",
+          "value_after": "NAVAYUG BYKES",
+          "confidence_change": 8.92
+        },
+        {
+          "strategy": "region_recrop",
+          "value_before": "NAVAYUG BYKES",
+          "value_after": "3PAAEsr LAE NAVAYUG BYKES pt. Bon hF",
+          "confidence_change": -15.54
+        },
+        {
+          "strategy": "super_resolution",
+          "value_before": "NAVAYUG BYKES",
+          "value_after": "",
+          "confidence_change": -49.82
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 24/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 24.0,
+          "linguistic_plausibility": 54.89072833916072
+        },
+        "confidence_gap": 26.86,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 5
+      }
+    },
+    "id_top_left": {
+      "value": "Cpp. Bo,oum, FE.B. Potd. 44 UG BY",
+      "confidence": 60.88,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 130,
+        "y1": 133,
+        "x2": 453,
+        "y2": 198
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "Beacuri..E.A Acad.",
+          "value_after": "Cpp. Bo,oum, FE.B. Potd. 44 UG BY",
+          "confidence_change": 16.92
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "Cpp. Bo,oum, FE.B. Potd. 44 UG BY",
+          "value_after": "Cpp. Bo.om, kE.B. Pcd. 44 OG BY",
+          "confidence_change": -8.34
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "Cpp. Bo,oum, FE.B. Potd. 44 UG BY",
+          "value_after": "pp. Bescom.KE.8.Acad",
+          "confidence_change": -11.44
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 10/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 10.204081632653061,
+          "linguistic_plausibility": 53.76533294525886
+        },
+        "confidence_gap": 27.17,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "id_top_center": {
+      "value": "1.-l:F4 H4*+",
+      "confidence": 55.3,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 756,
+        "y1": 166,
+        "x2": 889,
+        "y2": 182
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "1.-l:F4 H4*+",
+          "value_after": "",
+          "confidence_change": -24.02
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "1.-l:F4 H4*+",
+          "value_after": "t \"फ",
+          "confidence_change": -5.7
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "linguistic_plausibility": 53.65
+        },
+        "confidence_gap": 44.7,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 2
+      }
+    },
+    "num_mid_center": {
+      "value": "1",
+      "confidence": 83.03,
+      "modality": "numeric",
+      "status": "confirmed",
+      "bounding_box": {
+        "x1": 835,
+        "y1": 239,
+        "x2": 885,
+        "y2": 263
+      }
+    },
+    "mixed_mid_right": {
+      "value": "pais: 121110",
+      "confidence": 64.39,
+      "modality": "mixed",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 1062,
+        "y1": 230,
+        "x2": 1256,
+        "y2": 268
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "Owe:13111%",
+          "value_after": "pais: 121110",
+          "confidence_change": 4.9
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "pais: 121110",
+          "value_after": "pwie: 13111",
+          "confidence_change": -4.5
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "pais: 121110",
+          "value_after": "Dalo:13110",
+          "confidence_change": -3.59
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 31/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 30.76923076923077,
+          "linguistic_plausibility": 57.775
+        },
+        "confidence_gap": 30.78,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "text_mid_left": {
+      "value": "Job Card No",
+      "confidence": 58.88,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 126,
+        "y1": 256,
+        "x2": 284,
+        "y2": 305
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "Job Cyru No",
+          "value_after": "Job Card No",
+          "confidence_change": 6.7
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "Job Card No",
+          "value_after": "JbCad No",
+          "confidence_change": -14.02
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "Job Card No",
+          "value_after": "Job Card No",
+          "confidence_change": -6.44
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 23/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 23.076923076923073,
+          "linguistic_plausibility": 56.67210880684827
+        },
+        "confidence_gap": 35.16,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "id_mid_left": {
+      "value": "SI.",
+      "confidence": 53.07,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 127,
+        "y1": 299,
+        "x2": 161,
+        "y2": 326
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "SI.",
+          "value_after": "",
+          "confidence_change": -21.37
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "SI.",
+          "value_after": "4",
+          "confidence_change": 2.55
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "4",
+          "value_after": "",
+          "confidence_change": -31.42
+        },
+        {
+          "strategy": "region_recrop",
+          "value_before": "4",
+          "value_after": "SI.",
+          "confidence_change": 8.52
+        },
+        {
+          "strategy": "super_resolution",
+          "value_before": "SI.",
+          "value_after": "",
+          "confidence_change": -39.95
+        },
+        {
+          "strategy": "engine_rotation",
+          "value_before": "SI.",
+          "value_after": "",
+          "confidence_change": -39.95
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "image_quality": 61.31553198484379
+        },
+        "confidence_gap": 35.86,
+        "recommended_action": "RESCAN_REQUIRED - Image quality too poor, request better scan",
+        "repair_attempts_count": 6
+      }
+    },
+    "id_mid_center": {
+      "value": "Yut.r y h.",
+      "confidence": 59.34,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 545,
+        "y1": 294,
+        "x2": 665,
+        "y2": 330
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "Yut.r y h.",
+          "value_after": "Yohhi No",
+          "confidence_change": -0.25
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "Yut.r y h.",
+          "value_after": "Yhg Hg",
+          "confidence_change": -15.97
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 31/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 30.76923076923077,
+          "ocr_confidence": 53.74193787574768
+        },
+        "confidence_gap": 40.66,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 2
+      }
+    },
+    "id_mid_center_field_010": {
+      "value": "10611",
+      "confidence": 54.64,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 677,
+        "y1": 296,
+        "x2": 819,
+        "y2": 329
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "HGC6.:!",
+          "value_after": "10611",
+          "confidence_change": 16.04
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "10611",
+          "value_after": "-{ \"#)1{",
+          "confidence_change": -13.71
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "10611",
+          "value_after": "",
+          "confidence_change": -46.21
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "ocr_confidence": 50.127094984054565
+        },
+        "confidence_gap": 29.43,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "id_mid_center_field_011": {
+      "value": "1:-",
+      "confidence": 66.41,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 869,
+        "y1": 299,
+        "x2": 916,
+        "y2": 323
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "1:-",
+          "value_after": "",
+          "confidence_change": -35.04
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "1:-",
+          "value_after": "",
+          "confidence_change": -42.54
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "combined_degradation",
+        "failure_reason": "Multiple signals below threshold — combined degradation across quality dimensions",
+        "failure_signals": {
+          "cross_engine_agreement": 50.0,
+          "linguistic_plausibility": 55.0
+        },
+        "confidence_gap": 33.59,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 2
+      }
+    },
+    "id_mid_left_field_012": {
+      "value": "No.",
+      "confidence": 56.91,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 116,
+        "y1": 321,
+        "x2": 170,
+        "y2": 361
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "No.",
+          "value_after": "No.",
+          "confidence_change": 21.8
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "No.",
+          "value_after": "Ho.",
+          "confidence_change": -9.82
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "No.",
+          "value_after": "No.",
+          "confidence_change": -21.41
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "linguistic_plausibility": 63.246910013008055
+        },
+        "confidence_gap": 21.3,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "id_mid_center_field_013": {
+      "value": "r. Hr",
+      "confidence": 55.71,
+      "modality": "special",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 920,
+        "y1": 308,
+        "x2": 997,
+        "y2": 326
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "Hh+ MI.",
+          "value_after": "r. Hr",
+          "confidence_change": 9.69
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "r. Hr",
+          "value_after": "Tit H",
+          "confidence_change": -15.03
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "r. Hr",
+          "value_after": "",
+          "confidence_change": -40.98
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 14/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 14.28571428571429,
+          "linguistic_plausibility": 56.55
+        },
+        "confidence_gap": 34.65,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 3
+      }
+    },
+    "text_mid_center": {
+      "value": "ParicyW",
+      "confidence": 64.19,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 523,
+        "y1": 343,
+        "x2": 624,
+        "y2": 373
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "ParicyW",
+          "value_after": "Parte.",
+          "confidence_change": -0.25
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "ParicyW",
+          "value_after": "PvtHi",
+          "confidence_change": -18.51
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "combined_degradation",
+        "failure_reason": "Multiple signals below threshold — combined degradation across quality dimensions",
+        "failure_signals": {
+          "linguistic_plausibility": 56.85865152545051,
+          "cross_engine_agreement": 57.14285714285714
+        },
+        "confidence_gap": 35.81,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 2
+      }
+    },
+    "text_mid_right": {
+      "value": "++",
+      "confidence": 55.25,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 1225,
+        "y1": 363,
+        "x2": 1261,
+        "y2": 388
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "++",
+          "value_after": "",
+          "confidence_change": -21.26
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "++",
+          "value_after": "H",
+          "confidence_change": -13.76
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "combined_degradation",
+        "failure_reason": "Multiple signals below threshold — combined degradation across quality dimensions",
+        "failure_signals": {
+          "cross_engine_agreement": 50.0,
+          "pattern_validation": 55.0
+        },
+        "confidence_gap": 44.75,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 2
+      }
+    },
+    "num_mid_right": {
+      "value": "606",
+      "confidence": 54.19,
+      "modality": "numeric",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 1122,
+        "y1": 400,
+        "x2": 1192,
+        "y2": 436
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "606",
+          "value_after": "",
+          "confidence_change": -20.51
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "606",
+          "value_after": "TfE",
+          "confidence_change": -22.51
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "image_quality": 61.87880087800018
+        },
+        "confidence_gap": 45.81,
+        "recommended_action": "RESCAN_REQUIRED - Image quality too poor, request better scan",
+        "repair_attempts_count": 2
+      }
+    },
+    "text_mid_left_field_017": {
+      "value": "Jac hlare",
+      "confidence": 45.11,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 457,
+        "y1": 436,
+        "x2": 664,
+        "y2": 480
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "dae",
+          "value_after": "Jac hlare",
+          "confidence_change": 15.08
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "Jac hlare",
+          "value_after": "Lirif Aiag",
+          "confidence_change": -15.86
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "Jac hlare",
+          "value_after": "JAC Dlnde",
+          "confidence_change": -4.05
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "ocr_confidence": 51.3994038105011
+        },
+        "confidence_gap": 39.94,
+        "recommended_action": "REJECT_AND_RESCAN - Value cannot be trusted, document needs rescanning",
+        "repair_attempts_count": 3
+      }
+    },
+    "num_mid_right_field_018": {
+      "value": "1",
+      "confidence": 83.71,
+      "modality": "numeric",
+      "status": "repaired",
+      "bounding_box": {
+        "x1": 1114,
+        "y1": 443,
+        "x2": 1214,
+        "y2": 476
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "15",
+          "value_after": "1",
+          "confidence_change": 31.88
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "1",
+          "value_after": "''=F",
+          "confidence_change": -52.15
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "1",
+          "value_after": "lEf",
+          "confidence_change": -52.15
+        }
+      ]
+    },
+    "num_mid_right_field_019": {
+      "value": "1500",
+      "confidence": 55.9,
+      "modality": "numeric",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 1108,
+        "y1": 478,
+        "x2": 1203,
+        "y2": 518
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "1510",
+          "value_after": "1500",
+          "confidence_change": 18.56
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "1500",
+          "value_after": "1510",
+          "confidence_change": -7.37
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "1500",
+          "value_after": "1500",
+          "confidence_change": -14.47
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "image_quality": 60.577876609749765
+        },
+        "confidence_gap": 25.54,
+        "recommended_action": "RESCAN_REQUIRED - Image quality too poor, request better scan",
+        "repair_attempts_count": 3
+      }
+    },
+    "num_mid_right_field_020": {
+      "value": "54",
+      "confidence": 59.84,
+      "modality": "numeric",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 1138,
+        "y1": 521,
+        "x2": 1198,
+        "y2": 559
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "54",
+          "value_after": "",
+          "confidence_change": -26.14
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "54",
+          "value_after": "ट ए३",
+          "confidence_change": -28.14
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "image_quality": 62.011294481468184
+        },
+        "confidence_gap": 40.16,
+        "recommended_action": "RESCAN_REQUIRED - Image quality too poor, request better scan",
+        "repair_attempts_count": 2
+      }
+    },
+    "text_bottom_center": {
+      "value": "taL",
+      "confidence": 47.27,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 956,
+        "y1": 914,
+        "x2": 1064,
+        "y2": 954
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "taL",
+          "value_after": "",
+          "confidence_change": -12.88
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "taL",
+          "value_after": "7i+0६",
+          "confidence_change": -5.23
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "engine_disagreement",
+        "failure_reason": "Low cross-engine agreement (score: 0/100) — OCR engines disagree on the text, indicating ambiguous handwriting",
+        "failure_signals": {
+          "cross_engine_agreement": 0.0,
+          "ocr_confidence": 54.99125123023987
+        },
+        "confidence_gap": 52.73,
+        "recommended_action": "REJECT_AND_RESCAN - Value cannot be trusted, document needs rescanning",
+        "repair_attempts_count": 2
+      }
+    },
+    "mixed_bottom_left": {
+      "value": "GSTIN:29ADPPN8475L12F",
+      "confidence": 61.74,
+      "modality": "mixed",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 89,
+        "y1": 981,
+        "x2": 414,
+        "y2": 1021
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "GSTN:29AQPPN$75L12F",
+          "value_after": "HN:29APPPNeA75Lf2F",
+          "confidence_change": 2.0
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "HN:29APPPNeA75Lf2F",
+          "value_after": "TN :29AQPPN&7sL1EF",
+          "confidence_change": -2.18
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "HN:29APPPNeA75Lf2F",
+          "value_after": "GSTIN:29ADPPN8475L12F",
+          "confidence_change": 4.05
+        },
+        {
+          "strategy": "region_recrop",
+          "value_before": "GSTIN:29ADPPN8475L12F",
+          "value_after": "PSTN:2OAQPPNEL12",
+          "confidence_change": -11.53
+        },
+        {
+          "strategy": "super_resolution",
+          "value_before": "GSTIN:29ADPPN8475L12F",
+          "value_after": "",
+          "confidence_change": -45.43
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "linguistic_anomaly",
+        "failure_reason": "Low cross-engine agreement (score: 25/100) — OCR engines disagree on the text, indicating ambiguous handwriting; Low linguistic plausibility (score: 46/100) — character sequences are unusual, possibly garbled",
+        "failure_signals": {
+          "cross_engine_agreement": 25.0,
+          "linguistic_plausibility": 46.02198852682394
+        },
+        "confidence_gap": 32.61,
+        "recommended_action": "MANUAL_ENTRY - Value unreliable, requires manual data entry",
+        "repair_attempts_count": 5
+      }
+    },
+    "text_bottom_center_field_023": {
+      "value": "TOTAL",
+      "confidence": 72.8,
+      "modality": "text",
+      "status": "uncorrectable",
+      "bounding_box": {
+        "x1": 981,
+        "y1": 960,
+        "x2": 1073,
+        "y2": 994
+      },
+      "repair_history": [
+        {
+          "strategy": "adaptive_binarization",
+          "value_before": "TOTAL",
+          "value_after": "TOTAL",
+          "confidence_change": 2.45
+        },
+        {
+          "strategy": "clahe_enhance",
+          "value_before": "TOTAL",
+          "value_after": "TOTAL",
+          "confidence_change": 1.35
+        },
+        {
+          "strategy": "deskew_denoise",
+          "value_before": "TOTAL",
+          "value_after": "TOTAL",
+          "confidence_change": -3.66
+        },
+        {
+          "strategy": "region_recrop",
+          "value_before": "TOTAL",
+          "value_after": "TITAL",
+          "confidence_change": -3.55
+        }
+      ],
+      "uncorrectable_report": {
+        "failure_type": "combined_degradation",
+        "failure_reason": "Multiple signals below threshold — combined degradation across quality dimensions",
+        "failure_signals": {
+          "cross_engine_agreement": 60.0,
+          "image_quality": 60.063451589428425
+        },
+        "confidence_gap": 23.4,
+        "recommended_action": "RESCAN_REQUIRED - Image quality too poor, request better scan",
+        "repair_attempts_count": 4
+      }
+    }
+  },
+  "summary": {
+    "total_fields": 23,
+    "confirmed": 1,
+    "repaired": 1,
+    "uncorrectable": 21,
+    "avg_confidence": 59.98,
+    "fields_above_threshold": 2,
+    "fields_needing_review": 20
+  },
+  "performance": {
+    "processing_time_seconds": 146.27,
+    "pages_processed": 1,
+    "avg_latency_per_page": 146.3,
+    "repair_attempts_total": 22,
+    "repair_success_count": 14,
+    "repair_success_rate": 63.6,
+    "total_repair_iterations": 68,
+    "avg_repair_iterations": 3.1
+  }
+}

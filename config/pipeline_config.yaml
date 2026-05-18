@@ -1,0 +1,125 @@
+# Pipeline Configuration - Form-Agnostic Handwritten Extraction
+# All parameters are configurable here. No hardcoded values in code.
+
+preprocessing:
+  dpi: 300
+  # Binarization methods to try (in order for self-repair)
+  binarization_methods:
+    - otsu
+    - sauvola
+    - niblack
+    - adaptive_gaussian
+    - clahe
+  # Denoising
+  denoise_strength: 10  # Non-local means h parameter
+  # Deskew
+  max_skew_angle: 15  # degrees, beyond this skip deskew
+
+layout_analysis:
+  # Minimum confidence to accept a detected region
+  region_confidence_threshold: 0.5
+  # Spatial proximity thresholds for key-value pairing (in pixels at 300 DPI)
+  label_value_max_distance_x: 400  # max horizontal gap between label and value
+  label_value_max_distance_y: 80   # max vertical gap
+  # Stroke width variance threshold to classify printed vs handwritten
+  stroke_width_variance_threshold: 2.5
+  # Minimum text region area (pixels^2)
+  min_region_area: 200
+
+ocr_engines:
+  primary: paddleocr
+  secondary:
+    - easyocr
+  # Languages to support
+  languages:
+    - en
+    - hi  # Hindi for mixed-language forms
+  # PaddleOCR specific
+  paddleocr:
+    use_angle_cls: true
+    lang: en
+    det_db_thresh: 0.3
+  # EasyOCR specific
+  easyocr:
+    paragraph: false
+    detail: 1
+
+confidence_scoring:
+  # Signal weights per modality (must sum to 1.0)
+  weights:
+    numeric:
+      ocr_confidence: 0.20
+      cross_engine_agreement: 0.35
+      pattern_validation: 0.30
+      image_quality: 0.10
+      linguistic_plausibility: 0.05
+    text:
+      ocr_confidence: 0.25
+      cross_engine_agreement: 0.25
+      pattern_validation: 0.05
+      image_quality: 0.15
+      linguistic_plausibility: 0.30
+    special:
+      ocr_confidence: 0.15
+      cross_engine_agreement: 0.30
+      pattern_validation: 0.35
+      image_quality: 0.15
+      linguistic_plausibility: 0.05
+    mixed:
+      ocr_confidence: 0.20
+      cross_engine_agreement: 0.25
+      pattern_validation: 0.20
+      image_quality: 0.15
+      linguistic_plausibility: 0.20
+
+  # Image quality thresholds
+  image_quality:
+    min_contrast_ratio: 0.3
+    min_laplacian_variance: 50  # Below this = blurry
+    max_skew_degrees: 5
+
+  # Pattern definitions (auto-detected, not hardcoded per form)
+  patterns:
+    aadhaar: '^\d{4}\s?\d{4}\s?\d{4}$'
+    pan: '^[A-Z]{5}\d{4}[A-Z]$'
+    phone_india: '^\+?91?\s?\d{10}$'
+    email: '^[\w\.\-]+@[\w\.\-]+\.[\w+$'
+    date_dmy: '^\d{1,2}[/\-\.]\d{1,2}[/\-\.]\d{2,4}$'
+    date_ymd: '^\d{4}[/\-\.]\d{1,2}[/\-\.]\d{1,2}$'
+    pincode: '^\d{6}$'
+    percentage: '^\d{1,3}\.?\d{0,2}\s?%?$'
+    marks: '^\d{1,3}\s?[/]\s?\d{1,3}$'
+
+self_repair:
+  # Maximum repair attempts before declaring uncorrectable
+  max_iterations: 7
+  # Minimum confidence improvement to continue (percentage points)
+  min_improvement_threshold: 1.0
+  # Number of consecutive no-improvement iterations before stopping
+  no_improvement_patience: 2
+  # Confidence threshold above which a field is "confirmed" (no repair needed)
+  confirm_threshold: 80.0
+  # Repair strategies in escalation order
+  strategies:
+    - name: adaptive_binarization
+      description: "Try alternative binarization methods"
+    - name: clahe_enhance
+      description: "CLAHE contrast enhancement for faded/uneven regions"
+    - name: deskew_denoise
+      description: "Correct skew and apply denoising"
+    - name: region_recrop
+      description: "Expand bounding box by 15% and re-OCR"
+    - name: super_resolution
+      description: "4x upscale with interpolation + re-OCR"
+    - name: engine_rotation
+      description: "Promote secondary engine result"
+    - name: lexicon_correction
+      description: "Levenshtein distance to nearest valid pattern"
+
+output:
+  # Include bounding box coordinates in output
+  include_bounding_box: true
+  # Include repair history for all fields (not just uncorrectable)
+  include_repair_history: true
+  # Confidence threshold below which to flag for human review
+  human_review_threshold: 70
